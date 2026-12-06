@@ -23,7 +23,7 @@ Analysis of ~99K orders from Olist, a Brazilian e-commerce marketplace, to under
 - **Power BI**: data model, DAX measures, calculated columns, interactive dashboard with a Year slicer
 
 ## Files
-- `olist_ecommerce_dashboard.pbix`: Power BI dashboard
+- `[olist_ecommerce_dashboard.pbix](https://drive.google.com/file/d/16waiYRlY8wLi4FjtJHa3VQOI7kWWNKM1/view?usp=sharing)`: Power BI dashboard
 - `olist_analysis.sql`: business questions answered in SQL
 - `dashboard.png`: dashboard screenshot
 
